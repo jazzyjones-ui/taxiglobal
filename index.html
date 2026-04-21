@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TaxiGlobal Services</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">TaxiGlobal <span class="highlight">Services</span></div>
+    <nav>
+        <a href="#">Home</a>
+        <a href="taxi.html">Taxi buchen</a>
+        <a href="hotel.html">Hotel buchen</a>
+        <a href="services.html">Angebote</a>
+        <a href="about.html">Über uns</a>
+        <a href="contact.html">Kontakt</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-text">
+        <h1>Unterwegs.<br>Zuhause.<br><span class="highlight">Weltweit.</span></h1>
+
+        <p>Barrierefreie Taxi- und Hotelbuchungen weltweit. Schnell, sicher und einfach.</p>
+
+        <div class="hex-container">
+            <div class="hex dark" onclick="location.href='hotel.html'">
+                🏨<br>Hotel buchen
+            </div>
+
+            <div class="hex" onclick="location.href='taxi.html'">
+                🚕<br>Taxi buchen
+            </div>
+        </div>
+
+        <div class="search-box">
+            <input list="cities" placeholder="Stadt suchen...">
+            <datalist id="cities">
+                <option>Berlin</option>
+                <option>Paris</option>
+                <option>London</option>
+                <option>New York</option>
+                <option>Tokyo</option>
+                <option>Dubai</option>
+                <option>Sydney</option>
+                <option>Madrid</option>
+                <option>Rom</option>
+                <option>Wien</option>
+                <option>Los Angeles</option>
+                <option>Toronto</option>
+                <option>Bangkok</option>
+                <option>Singapur</option>
+            </datalist>
+
+            <input type="date">
+            <input type="time">
+
+            <button onclick="search()">Suchen</button>
+        </div>
+    </div>
+
+    <div class="map">
+        <iframe 
+        src="https://www.google.com/maps?q=Europe&output=embed">
+        </iframe>
+    </div>
+</section>
+
+<footer>
+    © 2026 TaxiGlobal Services
+</footer>
+
+<script>
+function search() {
+    alert("Suche wird später implementiert.");
+}
+</script>
+
+</body>
+</html>
+</html>

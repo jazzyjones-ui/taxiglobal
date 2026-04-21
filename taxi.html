@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Taxi buchen - TaxiGlobal</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo"><b>TaxiGlobal</b> <span class="highlight">Services</span></div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="taxi.html">Taxi buchen</a>
+        <a href="hotel.html">Hotel buchen</a>
+        <a href="services.html">Angebote</a>
+        <a href="about.html">Über uns</a>
+        <a href="contact.html">Kontakt</a>
+    </nav>
+</header>
+
+<section class="hero">
+
+    <h1>Taxi <span class="highlight">buchen</span></h1>
+    <p>Finde barrierefreie Taxis weltweit und plane deine Route einfach.</p>
+
+    <!-- SUCHMASKE -->
+    <div class="search-box">
+        <input id="pickup" placeholder="Abholort eingeben">
+        <input id="destination" placeholder="Zielort eingeben">
+        <input type="date" id="date">
+        <input type="time" id="time">
+        <input type="number" placeholder="Personen" min="1" value="1">
+        <button onclick="startSearch()">Taxi suchen</button>
+    </div>
+
+    <!-- MAP -->
+    <h2>Karte</h2>
+    <iframe src="https://www.google.com/maps?q=Europe&output=embed"></iframe>
+
+</section>
+
+<script>
+// 🚕 Suche vorbereiten
+function startSearch() {
+    const pickup = document.getElementById("pickup").value;
+    const destination = document.getElementById("destination").value;
+
+    if (!pickup || !destination) {
+        alert("Bitte Abhol- und Zielort eingeben.");
+        return;
+    }
+
+    // 👉 Später: echte API / Routing hier rein
+    alert("Suche wird später mit echter Kartenfunktion verbunden.");
+}
+</script>
+
+</body>
+</html>
+</html>

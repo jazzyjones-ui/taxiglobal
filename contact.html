@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kontakt - TaxiGlobal</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo"><b>TaxiGlobal</b> <span class="highlight">Services</span></div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="taxi.html">Taxi buchen</a>
+        <a href="hotel.html">Hotel buchen</a>
+        <a href="services.html">Angebote</a>
+        <a href="about.html">Über uns</a>
+        <a href="contact.html">Kontakt</a>
+    </nav>
+</header>
+
+<div class="contact-form-container">
+
+    <h1>Kontakt</h1>
+
+    <div class="contact-info">
+        <p><strong>Name:</strong> Michael Kaiser</p>
+        <p><strong>Telefon:</strong> +49 170 1234567</p>
+        <p><strong>E-Mail:</strong> kontakt@taxi-global.com</p>
+    </div>
+
+    <h2>Nachricht senden</h2>
+
+    <form id="contactForm">
+        <input type="text" id="name" placeholder="Dein Name" required>
+        <input type="email" id="email" placeholder="Deine E-Mail" required>
+        <textarea id="message" placeholder="Deine Nachricht..." required></textarea>
+        <button type="submit">Nachricht senden</button>
+    </form>
+
+</div>
+
+<script>
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const name = document.getElementById("name").value;
+    const email = document.getElementById("email").value;
+    const message = document.getElementById("message").value;
+
+    // 👉 Aktuell: Mail öffnen (funktioniert sofort)
+    const mailtoLink = `mailto:kontakt@taxi-global.com?subject=Kontaktanfrage von ${name}&body=Name: ${name}%0D%0AEmail: ${email}%0D%0A%0D%0ANachricht:%0D%0A${message}`;
+
+    window.location.href = mailtoLink;
+});
+</script>
+
+</body>
+</html>
+</html>
